@@ -1,5 +1,5 @@
 | 指令        | IF    |  ID  | EXE  | MEM | WB |
-| --------   | ----- | ---- | ---- | ---- | :----: |
+| ---- | --- | ---- | ---- | ---- | :----: |
 | ADDIU  |   取指    |  A = R[x] | Res = A+Sign_extend(imm) | |R[x] = Res |
 | ADDIU3 |   取指    |  A = R[x] | Res = A+Sign_extend(imm) | |R[y] = Res |
 | ADDSP  |   取指    |  A = SP   | Res = A+Sign_extend(imm) | | SP = Res |
